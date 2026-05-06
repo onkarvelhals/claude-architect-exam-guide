@@ -12,7 +12,7 @@ The most important habit is to ask: where should responsibility live?
 
 This guide avoids exam-question content. The examples are original teaching examples that illustrate the underlying concepts.
 
-Guide link:
+Converted from Guide link:
 https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F8lsy243ftffjjy1cx9lm3o2bw%2Fpublic%2F1773274827%2FClaude+Certified+Architect+%E2%80%93+Foundations+Certification+Exam+Guide.pdf
 
 ---
